@@ -5,9 +5,16 @@
         "source": "github",
         "repo": "emilkowalski/skills"
       }
+    },
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
     }
   },
   "enabledPlugins": {
-    "emil@emilkowalski": true
+    "emil@emilkowalski": true,
+    "impeccable@impeccable": true
   }
 }
